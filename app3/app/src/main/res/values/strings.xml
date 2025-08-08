@@ -1,0 +1,22 @@
+<resources>
+    <!-- Tên ứng dụng -->
+    <string name="app_name">ToDo List</string>
+
+    <!-- Main screen -->
+    <string name="add_task">+ Add Task</string>
+    <string name="task_name">Task Name</string>
+    <string name="save_task">Save Task</string>
+
+    <!-- Edit screen -->
+    <string name="edit_task">Edit Task</string>
+    <string name="deadline">Deadline</string>
+    <string name="duration">Duration (days)</string>
+    <string name="description">Description</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+
+    <!-- Dialog -->
+    <string name="choose_action">Choose Action</string>
+    <string name="done">Done</string>
+    <string name="edit">Edit</string>
+</resources>
